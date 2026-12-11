@@ -12,7 +12,7 @@ Question → Investigation → Evidence → Spatial Context → Understanding �
 
 What AwareOn Does
 
-AwareOn helps users answer questions such as:
+AwareOn helps users answer questions such as :
 
 Which areas currently have the highest modeled landslide risk?
 
@@ -687,3 +687,4 @@ AwareOn should not be treated as an independent source of emergency warnings or 
 Author
 
 Priyesh Raj
+Shyam Swaroop N
